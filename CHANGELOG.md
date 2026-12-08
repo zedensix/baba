@@ -1,5 +1,7 @@
 # Changelog
 
+## [2.0.7](https://github.com/zedensix/baba/compare/v2.0.6...v2.0.7) (2026-12-08)
+
 ## [2.0.6](https://github.com/zedensix/baba/compare/v2.0.5...v2.0.6) (2026-11-19)
 
 ## [2.0.5](https://github.com/zedensix/baba/compare/v2.0.4...v2.0.5) (2026-11-13)
